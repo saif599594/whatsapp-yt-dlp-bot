@@ -1,0 +1,20 @@
+{
+  "name": "whatsapp-yt-dlp-bot",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@adiwajshing/baileys": "^3.5.2",
+    "body-parser": "^2.2.0",
+    "express": "^5.1.0",
+    "pino": "^9.7.0",
+    "qrcode": "^1.5.4",
+    "yt-dlp-wrap": "^2.3.12"
+  },
+  "description": ""
+}
